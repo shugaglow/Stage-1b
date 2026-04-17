@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="page">
+
+    <article class="profile-card" data-testid="test-profile-card">
+
+      
+      <div class="profile-top">
+
+        
+        <figure class="avatar-figure">
+          <img
+            src="avatar.jpg"
+            alt="Profile photo of Shugaglow"
+            class="avatar-img"
+            data-testid="test-user-avatar"
+          />
+        </figure>
+
+        <div class="profile-info">
+          <header>
+            <h2 class="user-name" data-testid="test-user-name">
+              Rare Victor
+            </h2>
+          </header>
+
+          <p class="user-bio" data-testid="test-user-bio">
+            UI/UX designer and front-end developer who loves building 
+            clean, accessible interfaces. Fashion enthusiast and 
+            occasional tiktoker.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="time-section">
+        <span class="time-label">Current time (ms):</span>
+        <span
+          class="user-time"
+          data-testid="test-user-time"
+          aria-live="polite"
+          aria-label="Current time in milliseconds"
+        >
+          <!-- js -->
+        </span>
+      </div>
+
+      <!-- ===== SOCIAL LINKS ===== -->
+    
+      <nav
+        class="social-links"
+        data-testid="test-user-social-links"
+        aria-label="Social media links"
+      >
+        <a
+          href="https://www.instagram.com/shugaglow_/"
+          data-testid="test-user-social-instagram"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link"
+          aria-label="Instagram profile"
+        >
+          Instagram
+
+        </a>
+
+        <a
+          href="https://github.com/shugaglow"
+          data-testid="test-user-social-github"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link"
+          aria-label="GitHub profile"
+        >
+          GitHub
+        </a>
+
+    
+      </nav>
+
+      <!-- ===== HOBBIES + DISLIKES ===== -->
+      <div class="lists-section">
+
+        <!-- Hobbies -->
+        <section class="list-block" aria-labelledby="hobbies-heading">
+          <h3 id="hobbies-heading" class="list-heading">Hobbies</h3>
+          <ul
+            class="profile-list"
+            data-testid="test-user-hobbies"
+            aria-label="Hobbies"
+          >
+            <li>Hiking</li>
+            <li>Photography</li>
+            <li>Building side projects</li>
+            <li>Reading fiction novels</li>
+          </ul>
+        </section>
+
+        <!-- Dislikes -->
+        <section class="list-block" aria-labelledby="dislikes-heading">
+          <h3 id="dislikes-heading" class="list-heading">Dislikes</h3>
+          <ul
+            class="profile-list"
+            data-testid="test-user-dislikes"
+            aria-label="Dislikes"
+          >
+            <li>Slow internet</li>
+            <li>Meetings without agendas</li>
+            <li>Unnecessary notifications</li>
+          </ul>
+        </section>
+
+      </div>
+
+    </article>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
